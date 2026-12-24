@@ -10,6 +10,15 @@
       "Base",
     ],
   },
+  "packages": [
+    {
+      "kind": "remote",
+      "repository": "https://github.com/googlemaps/ios-maps-sdk",
+      "version": {
+        "up-to-next-major-version": "11.4.0",
+      },
+    },
+  ],
   "files": [
     {
       "kind": "folder",
@@ -28,6 +37,7 @@
     },
     { "kind": "folder", "path": "PortCompassTests", "target-membership": [ "PortCompassTests" ] },
     { "kind": "folder", "path": "PortCompassUITests", "target-membership": [ "PortCompassUITests" ] },
+    { "kind": "group", "name": "Frameworks" },
     {
       "kind": "group",
       "name": "Products",
@@ -37,6 +47,8 @@
         { "path": "<PRODUCTS>/PortCompassUITests.xctest", "id": "4B88DA1D30DD0283002CA205", "type": "wrapper.cfbundle", "index": false },
       ],
     },
+    { "path": "README.md", "target-membership": [ "PortCompass/resources" ] },
+    { "kind": "folder", "path": "docs", "target-membership": [ "PortCompass" ] },
   ],
   "targets": [
     {
@@ -49,6 +61,13 @@
         "frameworks",
         "resources",
       ],
+      "package-product-members": [
+        {
+          "package": "ios-maps-sdk",
+          "product-name": "GoogleMaps",
+          "build-phase": { "build-phase": "frameworks" },
+        },
+      ],
       "build-settings": {
         "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
         "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
@@ -58,9 +77,10 @@
         "INFOPLIST_FILE": "PortCompass/Info.plist",
         "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents": "YES",
         "INFOPLIST_KEY_UILaunchStoryboardName": "LaunchScreen",
-        "INFOPLIST_KEY_UIMainStoryboardFile": "Main",
+        "INFOPLIST_KEY_UIMainStoryboardFile": "",
         "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad": "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight",
         "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone": "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight",
+        "IPHONEOS_DEPLOYMENT_TARGET": "18.6",
         "LD_RUNPATH_SEARCH_PATHS": [
           "$(inherited)",
           "@executable_path/Frameworks",
@@ -70,7 +90,7 @@
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "STRING_CATALOG_GENERATE_SYMBOLS": "YES",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
-        "SWIFT_DEFAULT_ACTOR_ISOLATION": "MainActor",
+        "SWIFT_DEFAULT_ACTOR_ISOLATION": "nonisolated",
         "SWIFT_EMIT_LOC_STRINGS": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
         "SWIFT_VERSION": "5.0",
@@ -95,7 +115,7 @@
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "1",
         "GENERATE_INFOPLIST_FILE": "YES",
-        "IPHONEOS_DEPLOYMENT_TARGET": "27.3",
+        "IPHONEOS_DEPLOYMENT_TARGET": "18.6",
         "MARKETING_VERSION": "1.0",
         "PRODUCT_BUNDLE_IDENTIFIER": "com.syuu.PortCompassTests",
         "PRODUCT_NAME": "$(TARGET_NAME)",
@@ -125,6 +145,7 @@
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "1",
         "GENERATE_INFOPLIST_FILE": "YES",
+        "IPHONEOS_DEPLOYMENT_TARGET": "18.6",
         "MARKETING_VERSION": "1.0",
         "PRODUCT_BUNDLE_IDENTIFIER": "com.syuu.PortCompassUITests",
         "PRODUCT_NAME": "$(TARGET_NAME)",
