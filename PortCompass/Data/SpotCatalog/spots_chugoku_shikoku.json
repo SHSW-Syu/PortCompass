@@ -1,0 +1,884 @@
+[
+  {
+    "name": "瓦町FLAG",
+    "shortLabel": "瓦町FLAG",
+    "category": "shopping",
+    "lat": 34.338858,
+    "lon": 134.052446,
+    "qualification": "広域複合商業拠点",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "高松城",
+    "shortLabel": "高松城",
+    "category": "sightseeing",
+    "lat": 34.350028,
+    "lon": 134.050386,
+    "qualification": "城郭・歴史史跡",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "四国村ギャラリー",
+    "shortLabel": "四国村ギャラリー",
+    "category": "sightseeing",
+    "lat": 34.345565,
+    "lon": 134.108837,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "豊島横尾館",
+    "shortLabel": "豊島横尾館",
+    "category": "sightseeing",
+    "lat": 34.486909,
+    "lon": 134.059661,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "土渕海峡",
+    "shortLabel": "土渕海峡",
+    "category": "sightseeing",
+    "lat": 34.48641,
+    "lon": 134.186311,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "北九州市漫画ミュージアム",
+    "shortLabel": "北九州市漫画",
+    "category": "sightseeing",
+    "lat": 33.887543,
+    "lon": 130.884731,
+    "qualification": "博物館・文化施設 ｜ 北九州市小倉北区",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "イオン",
+    "shortLabel": "イオン",
+    "category": "shopping",
+    "lat": 34.043561,
+    "lon": 132.961333,
+    "qualification": "広域複合商業拠点 ｜ 今治市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "村上三島記念館",
+    "shortLabel": "村上三島記念館",
+    "category": "sightseeing",
+    "lat": 34.255642,
+    "lon": 133.053595,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "松山城",
+    "shortLabel": "松山城",
+    "category": "sightseeing",
+    "lat": 33.845651,
+    "lon": 132.765746,
+    "qualification": "城郭・歴史史跡 ｜ 松山市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "湯築城",
+    "shortLabel": "湯築城",
+    "category": "sightseeing",
+    "lat": 33.848088,
+    "lon": 132.786775,
+    "qualification": "城郭・歴史史跡",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "宝厳寺",
+    "shortLabel": "宝厳寺",
+    "category": "sightseeing",
+    "lat": 33.851662,
+    "lon": 132.789976,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "ゆめタウン",
+    "shortLabel": "ゆめタウン",
+    "category": "shopping",
+    "lat": 34.346442,
+    "lon": 132.335364,
+    "qualification": "広域複合商業拠点",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "袋町小学校 平和資料館",
+    "shortLabel": "袋町小学校 平…",
+    "category": "sightseeing",
+    "lat": 34.391546,
+    "lon": 132.458252,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "そごう",
+    "shortLabel": "そごう",
+    "category": "shopping",
+    "lat": 34.395873,
+    "lon": 132.457094,
+    "qualification": "広域複合商業拠点 ｜ 広島市中区",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "広島三越",
+    "shortLabel": "広島三越",
+    "category": "shopping",
+    "lat": 34.393102,
+    "lon": 132.464287,
+    "qualification": "広域複合商業拠点",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "幟町カトリック教会",
+    "shortLabel": "幟町カトリック…",
+    "category": "sightseeing",
+    "lat": 34.39564,
+    "lon": 132.467758,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "福屋広島駅前店",
+    "shortLabel": "福屋広島駅前店",
+    "category": "shopping",
+    "lat": 34.396442,
+    "lon": 132.473728,
+    "qualification": "広域複合商業拠点",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "鳥取民藝美術館",
+    "shortLabel": "鳥取民藝美術館",
+    "category": "sightseeing",
+    "lat": 35.496117,
+    "lon": 134.22716,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "鳥取城跡",
+    "shortLabel": "鳥取城跡",
+    "category": "sightseeing",
+    "lat": 35.510012,
+    "lon": 134.241174,
+    "qualification": "城郭・歴史史跡",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "仁風閣",
+    "shortLabel": "仁風閣",
+    "category": "sightseeing",
+    "lat": 35.507173,
+    "lon": 134.237514,
+    "qualification": "博物館・文化施設 ｜ 鳥取市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "瑠璃光寺",
+    "shortLabel": "瑠璃光寺",
+    "category": "sightseeing",
+    "lat": 34.18984,
+    "lon": 131.471777,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "聖代寺",
+    "shortLabel": "聖代寺",
+    "category": "sightseeing",
+    "lat": 34.348363,
+    "lon": 134.114308,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "西光寺 58",
+    "shortLabel": "西光寺 58",
+    "category": "sightseeing",
+    "lat": 34.483069,
+    "lon": 134.187272,
+    "qualification": "歴史社寺・文化名所 ｜ 香川県小豆郡土庄町甲",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "北九州市立自然史・歴史博物館（いのちのたび博物館）",
+    "shortLabel": "北九州市立自然…",
+    "category": "sightseeing",
+    "lat": 33.869206,
+    "lon": 130.808505,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "到津の森公園",
+    "shortLabel": "到津の森公園",
+    "category": "leisure",
+    "lat": 33.874253,
+    "lon": 130.846413,
+    "qualification": "動物園・博物館相当施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "到津八幡神社",
+    "shortLabel": "到津八幡神社",
+    "category": "sightseeing",
+    "lat": 33.877697,
+    "lon": 130.85325,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "夜宮の大珪化木",
+    "shortLabel": "夜宮の大珪化木",
+    "category": "sightseeing",
+    "lat": 33.886253,
+    "lon": 130.832496,
+    "qualification": "地域ランドマーク・名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "東円坊",
+    "shortLabel": "東円坊",
+    "category": "sightseeing",
+    "lat": 34.246129,
+    "lon": 133.004839,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "日招八幡大神社",
+    "shortLabel": "日招八幡大神社",
+    "category": "sightseeing",
+    "lat": 33.817371,
+    "lon": 132.745635,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "愛媛大学ミュージアム",
+    "shortLabel": "愛媛大学",
+    "category": "sightseeing",
+    "lat": 33.849902,
+    "lon": 132.771471,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "LECT",
+    "shortLabel": "LECT",
+    "category": "shopping",
+    "lat": 34.37301,
+    "lon": 132.406682,
+    "qualification": "広域複合商業拠点",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "永徳寺 観音院",
+    "shortLabel": "永徳寺 観音院",
+    "category": "sightseeing",
+    "lat": 34.391385,
+    "lon": 132.440704,
+    "qualification": "歴史社寺・文化名所 ｜ 広島市西区",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "本川小学校平和資料館",
+    "shortLabel": "本川小学校平和…",
+    "category": "sightseeing",
+    "lat": 34.396219,
+    "lon": 132.450859,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "多聞院",
+    "shortLabel": "多聞院",
+    "category": "sightseeing",
+    "lat": 34.386795,
+    "lon": 132.471594,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "興福寺",
+    "shortLabel": "興福寺",
+    "category": "sightseeing",
+    "lat": 34.395403,
+    "lon": 132.489379,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "宇那木神社",
+    "shortLabel": "宇那木神社",
+    "category": "sightseeing",
+    "lat": 34.475517,
+    "lon": 132.479194,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "日香寺",
+    "shortLabel": "日香寺",
+    "category": "sightseeing",
+    "lat": 35.501856,
+    "lon": 134.24144,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "本願寺山口別院",
+    "shortLabel": "本願寺山口別院",
+    "category": "sightseeing",
+    "lat": 34.088065,
+    "lon": 131.394966,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "中原中也記念館",
+    "shortLabel": "中原中也記念館",
+    "category": "sightseeing",
+    "lat": 34.164779,
+    "lon": 131.457879,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "山口大神宮",
+    "shortLabel": "山口大神宮",
+    "category": "sightseeing",
+    "lat": 34.184393,
+    "lon": 131.46801,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "仁壁神社",
+    "shortLabel": "仁壁神社",
+    "category": "sightseeing",
+    "lat": 34.189182,
+    "lon": 131.49183,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "高松市歴史資料館",
+    "shortLabel": "高松市歴史資料館",
+    "category": "sightseeing",
+    "lat": 34.344031,
+    "lon": 134.034444,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "南光坊 (Nankōbō)",
+    "shortLabel": "南光坊",
+    "category": "sightseeing",
+    "lat": 34.068227,
+    "lon": 132.995306,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "東雲神社",
+    "shortLabel": "東雲神社",
+    "category": "sightseeing",
+    "lat": 33.844914,
+    "lon": 132.770769,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "広島市健康づくりセンター健康科学館",
+    "shortLabel": "広島市健康づく…",
+    "category": "sightseeing",
+    "lat": 34.376302,
+    "lon": 132.457202,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "住吉神社",
+    "shortLabel": "住吉神社",
+    "category": "sightseeing",
+    "lat": 34.384925,
+    "lon": 132.447384,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "山口市小郡文化資料館",
+    "shortLabel": "山口市小郡文化…",
+    "category": "sightseeing",
+    "lat": 34.10248,
+    "lon": 131.39366,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "伏石神社",
+    "shortLabel": "伏石神社",
+    "category": "sightseeing",
+    "lat": 34.311775,
+    "lon": 134.051919,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "香川大学博物館",
+    "shortLabel": "香川大学博物館",
+    "category": "sightseeing",
+    "lat": 34.343472,
+    "lon": 134.038259,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "中野天満神社",
+    "shortLabel": "中野天満神社",
+    "category": "sightseeing",
+    "lat": 34.338203,
+    "lon": 134.043656,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "金山神社",
+    "shortLabel": "金山神社",
+    "category": "sightseeing",
+    "lat": 34.331598,
+    "lon": 134.050434,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "琴平神社",
+    "shortLabel": "琴平神社",
+    "category": "sightseeing",
+    "lat": 34.337095,
+    "lon": 134.049426,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "多賀神社",
+    "shortLabel": "多賀神社",
+    "category": "sightseeing",
+    "lat": 34.337774,
+    "lon": 134.058563,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "旧松本家住宅",
+    "shortLabel": "旧松本家住宅",
+    "category": "sightseeing",
+    "lat": 33.8853,
+    "lon": 130.836546,
+    "qualification": "地域ランドマーク・名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "今治市河野美術館",
+    "shortLabel": "今治市河野美術館",
+    "category": "sightseeing",
+    "lat": 34.062772,
+    "lon": 132.998931,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "朝日八幡神社",
+    "shortLabel": "朝日八幡神社",
+    "category": "sightseeing",
+    "lat": 33.842127,
+    "lon": 132.74315,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "香川県民ホール",
+    "shortLabel": "香川県民ホール",
+    "category": "leisure",
+    "lat": 34.35064,
+    "lon": 134.053124,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "保護猫カフェ CATLOAF",
+    "shortLabel": "保護猫カフェ …",
+    "category": "leisure",
+    "lat": 34.345952,
+    "lon": 134.05175,
+    "qualification": "動物園・博物館相当施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "中山千枚田",
+    "shortLabel": "中山千枚田",
+    "category": "sightseeing",
+    "lat": 34.504193,
+    "lon": 134.239425,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "醤の郷現代美術館",
+    "shortLabel": "醤の郷現代美術館",
+    "category": "sightseeing",
+    "lat": 34.474685,
+    "lon": 134.317926,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "ゼンリンミュージアム",
+    "shortLabel": "ゼンリン",
+    "category": "sightseeing",
+    "lat": 33.885895,
+    "lon": 130.875985,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "耕三寺博物館",
+    "shortLabel": "耕三寺博物館",
+    "category": "sightseeing",
+    "lat": 34.304386,
+    "lon": 133.090396,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "一草庵",
+    "shortLabel": "一草庵",
+    "category": "sightseeing",
+    "lat": 33.853954,
+    "lon": 132.771832,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "ぎやまんガラス美術館",
+    "shortLabel": "ぎやまんガラス…",
+    "category": "sightseeing",
+    "lat": 33.854657,
+    "lon": 132.785499,
+    "qualification": "美術館・文化施設 ｜ 松山市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "広島文化学園HBGホール",
+    "shortLabel": "広島文化学園H…",
+    "category": "leisure",
+    "lat": 34.388649,
+    "lon": 132.448553,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "広島サッカーミュージアム",
+    "shortLabel": "広島サッカー",
+    "category": "sightseeing",
+    "lat": 34.40121,
+    "lon": 132.45473,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "広島市郷土資料館サテライト",
+    "shortLabel": "広島市郷土資料…",
+    "category": "sightseeing",
+    "lat": 34.396512,
+    "lon": 132.47401,
+    "qualification": "博物館・文化施設 ｜ 広島市南区",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "和船乗場",
+    "shortLabel": "和船乗場",
+    "category": "sightseeing",
+    "lat": 34.328185,
+    "lon": 134.044429,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "香川県文化会館",
+    "shortLabel": "香川県文化会館",
+    "category": "sightseeing",
+    "lat": 34.341808,
+    "lon": 134.045004,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "Open Air Observation Deck 8F",
+    "shortLabel": "Open Ai…",
+    "category": "sightseeing",
+    "lat": 34.352748,
+    "lon": 134.046481,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "松村画廊",
+    "shortLabel": "松村画廊",
+    "category": "sightseeing",
+    "lat": 34.346941,
+    "lon": 134.04961,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "マルテギャラリー",
+    "shortLabel": "マルテギャラリー",
+    "category": "sightseeing",
+    "lat": 34.351132,
+    "lon": 134.056182,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "西尾根展望台",
+    "shortLabel": "西尾根展望台",
+    "category": "sightseeing",
+    "lat": 34.355009,
+    "lon": 134.099134,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "Herb craft Milos",
+    "shortLabel": "Herb cr…",
+    "category": "sightseeing",
+    "lat": 34.473122,
+    "lon": 134.273147,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "與田寺宝物館",
+    "shortLabel": "與田寺宝物館",
+    "category": "sightseeing",
+    "lat": 34.241513,
+    "lon": 134.321807,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "中央公園花見台",
+    "shortLabel": "中央公園花見台",
+    "category": "sightseeing",
+    "lat": 33.872543,
+    "lon": 130.84131,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "大衆演劇館・宝劇場",
+    "shortLabel": "大衆演劇館・宝…",
+    "category": "leisure",
+    "lat": 33.873027,
+    "lon": 130.856224,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "パステルホール",
+    "shortLabel": "パステルホール",
+    "category": "leisure",
+    "lat": 33.883928,
+    "lon": 130.877897,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "町並み保存センター（菊伝）",
+    "shortLabel": "町並み保存セン…",
+    "category": "sightseeing",
+    "lat": 34.179754,
+    "lon": 132.865841,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "尾道市瀬戸田歴史民俗資料館",
+    "shortLabel": "尾道市瀬戸田歴…",
+    "category": "sightseeing",
+    "lat": 34.304422,
+    "lon": 133.08433,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "芙美子記念館",
+    "shortLabel": "芙美子記念館",
+    "category": "sightseeing",
+    "lat": 34.405819,
+    "lon": 133.196014,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "民芸伊予かすり会館",
+    "shortLabel": "民芸伊予かすり…",
+    "category": "sightseeing",
+    "lat": 33.856688,
+    "lon": 132.743733,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "キャメリアホール",
+    "shortLabel": "キャメリアホール",
+    "category": "leisure",
+    "lat": 33.835433,
+    "lon": 132.755497,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "庚申庵",
+    "shortLabel": "庚申庵",
+    "category": "sightseeing",
+    "lat": 33.843634,
+    "lon": 132.754876,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "坊ちゃん列車ミュージアム",
+    "shortLabel": "坊ちゃん列車",
+    "category": "sightseeing",
+    "lat": 33.835578,
+    "lon": 132.764161,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "乗松巖記念館「エスパス２１」",
+    "shortLabel": "乗松巖記念館「…",
+    "category": "sightseeing",
+    "lat": 33.833246,
+    "lon": 132.780479,
+    "qualification": "博物館・文化施設 ｜ 松山市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "ギャラリーサクラオ",
+    "shortLabel": "ギャラリーサク…",
+    "category": "sightseeing",
+    "lat": 34.356752,
+    "lon": 132.341534,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "Café&Gallery 柿尾坂 KAKIOZAKA",
+    "shortLabel": "Café&Ga…",
+    "category": "sightseeing",
+    "lat": 34.358216,
+    "lon": 132.338379,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "ひろみ画廊",
+    "shortLabel": "ひろみ画廊",
+    "category": "sightseeing",
+    "lat": 34.364384,
+    "lon": 132.340837,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "ギャラリー西山",
+    "shortLabel": "ギャラリー西山",
+    "category": "sightseeing",
+    "lat": 34.384224,
+    "lon": 132.411718,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "広島芸術センター",
+    "shortLabel": "広島芸術センター",
+    "category": "sightseeing",
+    "lat": 34.369303,
+    "lon": 132.442918,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "Shimint Hiroshima Incubation Base",
+    "shortLabel": "Shimint…",
+    "category": "sightseeing",
+    "lat": 34.396443,
+    "lon": 132.454797,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "kiond ひろしま",
+    "shortLabel": "kiond ひ…",
+    "category": "leisure",
+    "lat": 34.400592,
+    "lon": 132.45519,
+    "qualification": "広域遊園・テーマパーク",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "広島もとまち水族館",
+    "shortLabel": "広島もとまち水…",
+    "category": "leisure",
+    "lat": 34.396668,
+    "lon": 132.456973,
+    "qualification": "水族館・博物館相当施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "gallery G",
+    "shortLabel": "gallery…",
+    "category": "sightseeing",
+    "lat": 34.399744,
+    "lon": 132.464938,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "鳥取市こども科学館",
+    "shortLabel": "鳥取市こども科…",
+    "category": "sightseeing",
+    "lat": 35.492372,
+    "lon": 134.234453,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "梨花ホール",
+    "shortLabel": "梨花ホール",
+    "category": "leisure",
+    "lat": 35.501914,
+    "lon": 134.23714,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "栄山自然観察の森",
+    "shortLabel": "栄山自然観察の森",
+    "category": "sightseeing",
+    "lat": 34.101144,
+    "lon": 131.388227,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  }
+]

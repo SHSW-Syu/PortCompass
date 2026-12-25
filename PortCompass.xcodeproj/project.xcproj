@@ -20,6 +20,7 @@
     },
   ],
   "files": [
+    { "kind": "folder", "path": "Scripts", "target-membership": [ "PortCompass" ] },
     {
       "kind": "folder",
       "path": "PortCompass",

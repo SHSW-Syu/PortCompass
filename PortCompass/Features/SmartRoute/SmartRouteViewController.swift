@@ -89,7 +89,7 @@ final class SmartRouteViewController: UIViewController, GMSMapViewDelegate {
 
             sheetVC.view.leadingAnchor.constraint(equalTo: view.leadingAnchor),
             sheetVC.view.trailingAnchor.constraint(equalTo: view.trailingAnchor),
-            sheetVC.view.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor)
+            sheetVC.view.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor, constant: -4)
         ])
     }
 
@@ -108,7 +108,6 @@ final class SmartRouteViewController: UIViewController, GMSMapViewDelegate {
     // MARK: - Map Rendering
 
     private func syncMapOverlays() {
-        // ルート選択中は推奨ルートと借返ポートに視線を集中させるため周辺ポートを抑える
         ambientMarkers.forEach { $0.map = nil }
         ambientMarkers.removeAll()
 
@@ -126,7 +125,7 @@ final class SmartRouteViewController: UIViewController, GMSMapViewDelegate {
                 destination: destination
             )
         } else {
-            mapView.padding = UIEdgeInsets(top: 150, left: 12, bottom: 24, right: 12)
+            mapView.padding = UIEdgeInsets(top: 150, left: 12, bottom: 16, right: 12)
             renderAmbientStations(viewModel.nearbyStations)
         }
     }
@@ -153,8 +152,7 @@ final class SmartRouteViewController: UIViewController, GMSMapViewDelegate {
         origin: PlacePoint,
         destination: PlacePoint
     ) {
-        // 上下SwiftUIカードに隠れないようカメラ余白を設定
-        mapView.padding = UIEdgeInsets(top: 160, left: 24, bottom: 220, right: 24)
+        mapView.padding = UIEdgeInsets(top: 160, left: 24, bottom: 216, right: 24)
 
         drawWalkDashedPolyline(coordinates: geometry.walkToPickup.coordinates)
         drawCyclingSolidPolyline(coordinates: geometry.ride.coordinates)
@@ -215,7 +213,6 @@ final class SmartRouteViewController: UIViewController, GMSMapViewDelegate {
             .solidColor(AppColors.routeWalkingUI),
             .solidColor(.clear)
         ]
-        // 10m実線・8m空白の破線パターンで徒歩区間を表現
         polyline.spans = GMSStyleSpans(path, styles, [10, 8], .rhumb)
         polyline.zIndex = 2
         polyline.map = mapView

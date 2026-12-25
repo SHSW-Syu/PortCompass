@@ -30,6 +30,11 @@ struct ThreeLegRouteGeometry: Sendable {
     let walkFromDropoff: RouteLegGeometry
 }
 
+struct TwoLegExploreGeometry: Sendable {
+    let rideToReturnPort: RouteLegGeometry
+    let walkToSpot: RouteLegGeometry
+}
+
 protocol RoutingRepositoryProtocol: Sendable {
     func searchPlace(query: String, near center: CLLocationCoordinate2D) async throws -> PlacePoint
     func fetchThreeLegGeometry(
@@ -38,6 +43,11 @@ protocol RoutingRepositoryProtocol: Sendable {
         dropoff: CLLocationCoordinate2D,
         destination: CLLocationCoordinate2D
     ) async -> ThreeLegRouteGeometry
+    func fetchExploreGeometry(
+        basePort: CLLocationCoordinate2D,
+        returnPort: CLLocationCoordinate2D,
+        spot: CLLocationCoordinate2D
+    ) async -> TwoLegExploreGeometry
 }
 
 enum RoutingError: Error, LocalizedError {
@@ -86,6 +96,20 @@ struct RoutingRepository: RoutingRepositoryProtocol {
             walkToPickup: walk1,
             ride: ride,
             walkFromDropoff: walk2
+        )
+    }
+
+    func fetchExploreGeometry(
+        basePort: CLLocationCoordinate2D,
+        returnPort: CLLocationCoordinate2D,
+        spot: CLLocationCoordinate2D
+    ) async -> TwoLegExploreGeometry {
+        async let ride = calculateStreetLeg(from: basePort, to: returnPort)
+        async let walk = calculateStreetLeg(from: returnPort, to: spot)
+
+        return await TwoLegExploreGeometry(
+            rideToReturnPort: ride,
+            walkToSpot: walk
         )
     }
 

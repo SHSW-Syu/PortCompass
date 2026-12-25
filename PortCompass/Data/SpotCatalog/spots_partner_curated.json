@@ -1,0 +1,70 @@
+[
+  {
+    "name": "南池袋公園",
+    "shortLabel": "南池袋公園",
+    "category": "park",
+    "lat": 35.7277,
+    "lon": 139.7138,
+    "qualification": "自治体拠点芝生公園",
+    "sourceType": "municipality",
+    "sourceLabel": "豊島区周遊選定"
+  },
+  {
+    "name": "東京染井温泉 Sakura",
+    "shortLabel": "染井温泉",
+    "category": "leisure",
+    "lat": 35.7385,
+    "lon": 139.7440,
+    "qualification": "天然温泉・地域温浴施設",
+    "sourceType": "municipality",
+    "sourceLabel": "豊島区周遊選定"
+  },
+  {
+    "name": "雑司ヶ谷鬼子母神堂",
+    "shortLabel": "鬼子母神堂",
+    "category": "sightseeing",
+    "lat": 35.7202,
+    "lon": 139.7150,
+    "qualification": "国指定重要文化財",
+    "sourceType": "municipality",
+    "sourceLabel": "豊島区文化遺産"
+  },
+  {
+    "name": "自由学園明日館",
+    "shortLabel": "自由学園明日館",
+    "category": "sightseeing",
+    "lat": 35.7268,
+    "lon": 139.7047,
+    "qualification": "国指定重要文化財建築",
+    "sourceType": "municipality",
+    "sourceLabel": "豊島区文化遺産"
+  },
+  {
+    "name": "サンシャインシティ（水族館・展望公園）",
+    "shortLabel": "サンシャイン",
+    "category": "leisure",
+    "lat": 35.7289,
+    "lon": 139.7196,
+    "qualification": "博物館相当施設・広域複合街区",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "Hareza池袋（劇場・シネマ複合街区）",
+    "shortLabel": "Hareza池袋",
+    "category": "leisure",
+    "lat": 35.7311,
+    "lon": 139.7155,
+    "qualification": "官民連携劇場・シネマ複合拠点",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "横浜赤レンガ倉庫",
+    "shortLabel": "赤レンガ倉庫",
+    "category": "shopping",
+    "lat": 35.4526,
+    "lon": 139.6429,
+    "qualification": "歴史的港湾文化・商業複合拠点",
+    "sourceType": "municipality",
+    "sourceLabel": "横浜市回遊拠点"
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "name": "旧函館区公会堂",
+    "shortLabel": "旧函館区公会堂",
+    "category": "sightseeing",
+    "lat": 41.765038,
+    "lon": 140.708921,
+    "qualification": "地域ランドマーク・名所 ｜ 函館市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "石割桜",
+    "shortLabel": "石割桜",
+    "category": "sightseeing",
+    "lat": 39.70379,
+    "lon": 141.151233,
+    "qualification": "地域ランドマーク・名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "函館護国神社",
+    "shortLabel": "函館護国神社",
+    "category": "sightseeing",
+    "lat": 41.759303,
+    "lon": 140.71338,
+    "qualification": "歴史社寺・文化名所 ｜ 函館市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "実行寺",
+    "shortLabel": "実行寺",
+    "category": "sightseeing",
+    "lat": 41.7688,
+    "lon": 140.701884,
+    "qualification": "歴史社寺・文化名所 ｜ 函館市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "函館市北方民族資料館",
+    "shortLabel": "函館市北方民族…",
+    "category": "sightseeing",
+    "lat": 41.767205,
+    "lon": 140.71185,
+    "qualification": "博物館・文化施設 ｜ 函館市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "北海道坂本龍馬記念館",
+    "shortLabel": "北海道坂本龍馬…",
+    "category": "sightseeing",
+    "lat": 41.763926,
+    "lon": 140.718629,
+    "qualification": "博物館・文化施設 ｜ 函館市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "はこだてみらい館",
+    "shortLabel": "はこだてみらい館",
+    "category": "sightseeing",
+    "lat": 41.772906,
+    "lon": 140.728624,
+    "qualification": "博物館・文化施設 ｜ 函館市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "青森市森林博物館",
+    "shortLabel": "青森市森林博物館",
+    "category": "sightseeing",
+    "lat": 40.831537,
+    "lon": 140.725772,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "善知鳥神社",
+    "shortLabel": "善知鳥神社",
+    "category": "sightseeing",
+    "lat": 40.826659,
+    "lon": 140.742728,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "瑞巌寺",
+    "shortLabel": "瑞巌寺",
+    "category": "sightseeing",
+    "lat": 38.372176,
+    "lon": 141.059558,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "盛岡城",
+    "shortLabel": "盛岡城",
+    "category": "sightseeing",
+    "lat": 39.700125,
+    "lon": 141.150205,
+    "qualification": "城郭・歴史史跡",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "盛岡てがみ館",
+    "shortLabel": "盛岡てがみ館",
+    "category": "sightseeing",
+    "lat": 39.700085,
+    "lon": 141.154681,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "Lovina",
+    "shortLabel": "Lovina",
+    "category": "shopping",
+    "lat": 40.828019,
+    "lon": 140.734271,
+    "qualification": "広域複合商業拠点",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "カトリック 函館 元町教会",
+    "shortLabel": "カトリック 函…",
+    "category": "sightseeing",
+    "lat": 41.763257,
+    "lon": 140.71316,
+    "qualification": "歴史社寺・文化名所 ｜ 函館市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "湯倉神社",
+    "shortLabel": "湯倉神社",
+    "category": "sightseeing",
+    "lat": 41.782083,
+    "lon": 140.791015,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "本誓寺",
+    "shortLabel": "本誓寺",
+    "category": "sightseeing",
+    "lat": 39.709347,
+    "lon": 141.154664,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "小野幌神社",
+    "shortLabel": "小野幌神社",
+    "category": "sightseeing",
+    "lat": 43.050144,
+    "lon": 141.483536,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "江別神社",
+    "shortLabel": "江別神社",
+    "category": "sightseeing",
+    "lat": 43.110816,
+    "lon": 141.554267,
+    "qualification": "歴史社寺・文化名所 ｜ 江別市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "函館山展望台",
+    "shortLabel": "函館山展望台",
+    "category": "sightseeing",
+    "lat": 41.75943,
+    "lon": 140.704641,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "ベルギーオルゲールミュージアム",
+    "shortLabel": "ベルギーオルゲ…",
+    "category": "sightseeing",
+    "lat": 38.372176,
+    "lon": 141.066827,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "盛岡市民文化ホール",
+    "shortLabel": "盛岡市民文化ホ…",
+    "category": "leisure",
+    "lat": 39.701158,
+    "lon": 141.133595,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "岩手教育会館多目的ホール",
+    "shortLabel": "岩手教育会館多…",
+    "category": "leisure",
+    "lat": 39.701703,
+    "lon": 141.149826,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "implexus art gallery",
+    "shortLabel": "implexu…",
+    "category": "sightseeing",
+    "lat": 39.705044,
+    "lon": 141.155177,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "北広島市芸術文化ホール",
+    "shortLabel": "北広島市芸術文…",
+    "category": "leisure",
+    "lat": 42.97927,
+    "lon": 141.565241,
+    "qualification": "劇場・文化芸術ホール ｜ 北広島市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "えぽあホール",
+    "shortLabel": "えぽあホール",
+    "category": "leisure",
+    "lat": 43.074626,
+    "lon": 141.494359,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "函館クリスマスファンタジー",
+    "shortLabel": "函館クリスマス…",
+    "category": "sightseeing",
+    "lat": 41.767049,
+    "lon": 140.716788,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "湯の川温泉足湯「湯巡り舞台」",
+    "shortLabel": "湯の川温泉足湯…",
+    "category": "sightseeing",
+    "lat": 41.779614,
+    "lon": 140.78568,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "青森市民ホール",
+    "shortLabel": "青森市民ホール",
+    "category": "leisure",
+    "lat": 40.826676,
+    "lon": 140.733144,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "白衣観音展望台",
+    "shortLabel": "白衣観音展望台",
+    "category": "sightseeing",
+    "lat": 38.366054,
+    "lon": 141.053033,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "松島博物館",
+    "shortLabel": "松島博物館",
+    "category": "sightseeing",
+    "lat": 38.369488,
+    "lon": 141.061367,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  }
+]

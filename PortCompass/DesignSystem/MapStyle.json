@@ -2,16 +2,32 @@
   {
     "featureType": "all",
     "elementType": "geometry",
-    "stylers": [{ "saturation": -75 }, { "lightness": 12 }]
+    "stylers": [{ "saturation": -80 }, { "lightness": 12 }]
   },
   {
-    "featureType": "poi.business",
+    "featureType": "all",
+    "elementType": "labels.text.fill",
+    "stylers": [{ "saturation": -75 }, { "lightness": 18 }]
+  },
+  {
+    "featureType": "poi",
+    "elementType": "labels",
+    "stylers": [{ "visibility": "off" }]
+  },
+  {
+    "featureType": "poi.park",
+    "elementType": "geometry.fill",
+    "stylers": [{ "color": "#e5ece7" }]
+  },
+  {
+    "featureType": "road.highway",
+    "elementType": "labels.icon",
     "stylers": [{ "visibility": "off" }]
   },
   {
     "featureType": "transit.station",
     "elementType": "labels.icon",
-    "stylers": [{ "saturation": -40 }]
+    "stylers": [{ "saturation": -70 }, { "lightness": 15 }]
   },
   {
     "featureType": "water",

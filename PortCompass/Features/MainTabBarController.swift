@@ -16,16 +16,18 @@ final class MainTabBarController: UITabBarController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        configureAppearance()
+        configureNativeAppearance()
         setupTabs()
     }
 
-    private func configureAppearance() {
-        let appearance = UITabBarAppearance()
-        appearance.configureWithOpaqueBackground()
-        appearance.backgroundColor = AppColors.surfacePrimaryUI
-        tabBar.standardAppearance = appearance
-        tabBar.scrollEdgeAppearance = appearance
+    /// OS標準の半透明マテリアルを維持し、背面のボトムシートが自然に透過するように構成する
+    private func configureNativeAppearance() {
+        if ProcessInfo.processInfo.operatingSystemVersion.majorVersion < 26 {
+            let appearance = UITabBarAppearance()
+            appearance.configureWithDefaultBackground()
+            tabBar.standardAppearance = appearance
+            tabBar.scrollEdgeAppearance = appearance
+        }
         tabBar.tintColor = AppColors.routeCyclingUI
         tabBar.unselectedItemTintColor = AppColors.textMutedUI
     }

@@ -24,12 +24,9 @@ enum AppColors {
     static let textMuted = Color(uiColor: textMutedUI)
 
     // MARK: - Brand & Route Accent
-    /// ブランドアクセント（背景用アンバーイエロー・文字は高コントラスト濃色と組み合わせる）
     static let brandAccentUI = UIColor(hex: 0xF5A623)
     static let brandAccentBgUI = UIColor(hex: 0xFFF4DC)
-    /// 自転車走行ルート（低彩度地図上で最も視認性の高いコバルトブルー）
     static let routeCyclingUI = UIColor(hex: 0x0F6CBD)
-    /// 徒歩アクセス区間（自転車区間と明確に区別するスレートグレー）
     static let routeWalkingUI = UIColor(hex: 0x526071)
 
     static let brandAccent = Color(uiColor: brandAccentUI)
@@ -54,7 +51,26 @@ enum AppColors {
     static let stockUnavailable = Color(uiColor: stockUnavailableUI)
     static let stockUnavailableBg = Color(uiColor: stockUnavailableBgUI)
 
-    // MARK: - Map Polygon Overlay (Tab 2 等時圏マスク用)
+    // MARK: - Explore 4-Category Deep Tone Palette
+    static let categoryParkUI = UIColor(hex: 0x0F766E)
+    static let categoryShoppingUI = UIColor(hex: 0xC2410C)
+    static let categoryLeisureUI = UIColor(hex: 0x6D28D9)
+    static let categorySightseeingUI = UIColor(hex: 0xBE123C)
+
+    static func categoryUIColor(_ category: ExploreCategory) -> UIColor {
+        switch category {
+        case .park: return categoryParkUI
+        case .shopping: return categoryShoppingUI
+        case .leisure: return categoryLeisureUI
+        case .sightseeing: return categorySightseeingUI
+        }
+    }
+
+    static func categoryColor(_ category: ExploreCategory) -> Color {
+        Color(uiColor: categoryUIColor(category))
+    }
+
+    // MARK: - Map Polygon Overlay
     static let mapOuterMaskUI = UIColor(red: 0.12, green: 0.16, blue: 0.22, alpha: 0.32)
     static let isochroneStrokeUI = UIColor(hex: 0x0F6CBD)
 }

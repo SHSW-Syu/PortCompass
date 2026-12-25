@@ -1,0 +1,380 @@
+[
+  {
+    "name": "アメリカンビレッジ",
+    "shortLabel": "アメリカンビレ…",
+    "category": "sightseeing",
+    "lat": 26.316521,
+    "lon": 127.757364,
+    "qualification": "地域ランドマーク・名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "北谷町立博物館",
+    "shortLabel": "北谷町立博物館",
+    "category": "sightseeing",
+    "lat": 26.323865,
+    "lon": 127.759455,
+    "qualification": "博物館・文化施設 ｜ Chatan",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "ミュージックタウン音市場",
+    "shortLabel": "ミュージックタ…",
+    "category": "leisure",
+    "lat": 26.335018,
+    "lon": 127.799486,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "沖縄市戦後文化資料展示室 ヒストリート",
+    "shortLabel": "沖縄市戦後文化…",
+    "category": "sightseeing",
+    "lat": 26.337136,
+    "lon": 127.797164,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "人吉城址",
+    "shortLabel": "人吉城址",
+    "category": "sightseeing",
+    "lat": 32.21112,
+    "lon": 130.766561,
+    "qualification": "城郭・歴史史跡 ｜ 人吉市",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "北九州市漫画ミュージアム",
+    "shortLabel": "北九州市漫画",
+    "category": "sightseeing",
+    "lat": 33.887543,
+    "lon": 130.884731,
+    "qualification": "博物館・文化施設 ｜ 北九州市小倉北区",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "悟真寺",
+    "shortLabel": "悟真寺",
+    "category": "sightseeing",
+    "lat": 32.752181,
+    "lon": 129.861997,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "北九州市立自然史・歴史博物館（いのちのたび博物館）",
+    "shortLabel": "北九州市立自然…",
+    "category": "sightseeing",
+    "lat": 33.869206,
+    "lon": 130.808505,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "到津の森公園",
+    "shortLabel": "到津の森公園",
+    "category": "leisure",
+    "lat": 33.874253,
+    "lon": 130.846413,
+    "qualification": "動物園・博物館相当施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "到津八幡神社",
+    "shortLabel": "到津八幡神社",
+    "category": "sightseeing",
+    "lat": 33.877697,
+    "lon": 130.85325,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "夜宮の大珪化木",
+    "shortLabel": "夜宮の大珪化木",
+    "category": "sightseeing",
+    "lat": 33.886253,
+    "lon": 130.832496,
+    "qualification": "地域ランドマーク・名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "本願寺山口別院",
+    "shortLabel": "本願寺山口別院",
+    "category": "sightseeing",
+    "lat": 34.088065,
+    "lon": 131.394966,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "サンエーハンビータウン",
+    "shortLabel": "サンエーハンビ…",
+    "category": "shopping",
+    "lat": 26.301598,
+    "lon": 127.760243,
+    "qualification": "広域複合商業拠点 ｜ 北谷町",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "プラザハウスショッピングセンター",
+    "shortLabel": "プラザハウスシ…",
+    "category": "shopping",
+    "lat": 26.318814,
+    "lon": 127.793826,
+    "qualification": "広域複合商業拠点",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "沖縄こどもの国",
+    "shortLabel": "沖縄こどもの国",
+    "category": "leisure",
+    "lat": 26.327696,
+    "lon": 127.803502,
+    "qualification": "動物園・博物館相当施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "沖縄市立郷土博物館",
+    "shortLabel": "沖縄市立郷土博…",
+    "category": "sightseeing",
+    "lat": 26.331678,
+    "lon": 127.795189,
+    "qualification": "博物館・文化施設 ｜ 沖縄県沖縄市上地2-19-6　文化センター３階",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "旧松本家住宅",
+    "shortLabel": "旧松本家住宅",
+    "category": "sightseeing",
+    "lat": 33.8853,
+    "lon": 130.836546,
+    "qualification": "地域ランドマーク・名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "Sanno Shrine",
+    "shortLabel": "Sanno S…",
+    "category": "sightseeing",
+    "lat": 32.7674,
+    "lon": 129.868542,
+    "qualification": "歴史社寺・文化名所",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "おきなわワールド",
+    "shortLabel": "おきなわワールド",
+    "category": "sightseeing",
+    "lat": 26.139828,
+    "lon": 127.749014,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "百名ビーチ",
+    "shortLabel": "百名ビーチ",
+    "category": "sightseeing",
+    "lat": 26.139233,
+    "lon": 127.796188,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "当添漁港",
+    "shortLabel": "当添漁港",
+    "category": "sightseeing",
+    "lat": 26.190102,
+    "lon": 127.77462,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "西原ビーチ",
+    "shortLabel": "西原ビーチ",
+    "category": "sightseeing",
+    "lat": 26.211711,
+    "lon": 127.770299,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "西原タッチュー",
+    "shortLabel": "西原タッチュー",
+    "category": "sightseeing",
+    "lat": 26.21407,
+    "lon": 127.772536,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "知念海洋レジャーセンター",
+    "shortLabel": "知念海洋レジャ…",
+    "category": "sightseeing",
+    "lat": 26.174462,
+    "lon": 127.829641,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "安座真港",
+    "shortLabel": "安座真港",
+    "category": "sightseeing",
+    "lat": 26.181015,
+    "lon": 127.825802,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "中城村浜漁港",
+    "shortLabel": "中城村浜漁港",
+    "category": "sightseeing",
+    "lat": 26.253572,
+    "lon": 127.793172,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "熱田漁港",
+    "shortLabel": "熱田漁港",
+    "category": "sightseeing",
+    "lat": 26.2964,
+    "lon": 127.812161,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "ライカム・アンソロポロジー",
+    "shortLabel": "ライカム・アン…",
+    "category": "sightseeing",
+    "lat": 26.319027,
+    "lon": 127.793957,
+    "qualification": "美術館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "諸見民芸館",
+    "shortLabel": "諸見民芸館",
+    "category": "sightseeing",
+    "lat": 26.327413,
+    "lon": 127.79195,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "うんこミュージアムOKINAWA",
+    "shortLabel": "うんこミュージ…",
+    "category": "leisure",
+    "lat": 26.314622,
+    "lon": 127.797117,
+    "qualification": "広域遊園・テーマパーク",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "泡瀬漁港",
+    "shortLabel": "泡瀬漁港",
+    "category": "sightseeing",
+    "lat": 26.323128,
+    "lon": 127.837264,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "ゼンリンミュージアム",
+    "shortLabel": "ゼンリン",
+    "category": "sightseeing",
+    "lat": 33.885895,
+    "lon": 130.875985,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "ハブ博物公園",
+    "shortLabel": "ハブ博物公園",
+    "category": "leisure",
+    "lat": 26.140155,
+    "lon": 127.74874,
+    "qualification": "動物園・博物館相当施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "大城グスク（ウフグスクグスク）",
+    "shortLabel": "大城グスク",
+    "category": "sightseeing",
+    "lat": 26.140333,
+    "lon": 127.791503,
+    "qualification": "城郭・歴史史跡",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "昭和博物館~私はレトロ~",
+    "shortLabel": "昭和博物館~私…",
+    "category": "sightseeing",
+    "lat": 26.2012,
+    "lon": 127.755331,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "西原劇場",
+    "shortLabel": "西原劇場",
+    "category": "sightseeing",
+    "lat": 26.223719,
+    "lon": 127.757201,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "埋蔵文化財センター",
+    "shortLabel": "埋蔵文化財セン…",
+    "category": "sightseeing",
+    "lat": 26.243348,
+    "lon": 127.759853,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "市民小劇場あしびなー",
+    "shortLabel": "市民小劇場あし…",
+    "category": "leisure",
+    "lat": 26.341033,
+    "lon": 127.798504,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "中央公園花見台",
+    "shortLabel": "中央公園花見台",
+    "category": "sightseeing",
+    "lat": 33.872543,
+    "lon": 130.84131,
+    "qualification": "展望施設・景勝地",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "大衆演劇館・宝劇場",
+    "shortLabel": "大衆演劇館・宝…",
+    "category": "leisure",
+    "lat": 33.873027,
+    "lon": 130.856224,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "パステルホール",
+    "shortLabel": "パステルホール",
+    "category": "leisure",
+    "lat": 33.883928,
+    "lon": 130.877897,
+    "qualification": "劇場・文化芸術ホール",
+    "sourceType": "publicStandard"
+  },
+  {
+    "name": "長崎市歴史民俗資料館",
+    "shortLabel": "長崎市歴史民俗…",
+    "category": "sightseeing",
+    "lat": 32.764013,
+    "lon": 129.868737,
+    "qualification": "博物館・文化施設",
+    "sourceType": "publicStandard"
+  }
+]
